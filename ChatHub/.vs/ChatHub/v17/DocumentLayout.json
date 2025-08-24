@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|i:\\fiverr\\fiverr_work_06\\chathub\\chathub\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|solutionrelative:chathub\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|i:\\fiverr\\fiverr_work_06\\chathub\\chathub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|solutionrelative:chathub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|i:\\fiverr\\fiverr_work_06\\chathub\\chathub\\repositories\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|solutionrelative:chathub\\repositories\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|i:\\fiverr\\fiverr_work_06\\chathub\\chathub\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|solutionrelative:chathub\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|i:\\fiverr\\fiverr_work_06\\chathub\\chathub\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|solutionrelative:chathub\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|i:\\fiverr\\fiverr_work_06\\chathub\\chathub\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A60FDC-3BA7-4DE0-875B-91D68B0D9925}|ChatHub\\ChatHub.csproj|solutionrelative:chathub\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ChatHub\\Hubs\\ChatHub.cs",
+              "ToolTip": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "ChatHub\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T16:52:18.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Program.cs",
+              "RelativeDocumentMoniker": "ChatHub\\Program.cs",
+              "ToolTip": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Program.cs",
+              "RelativeToolTip": "ChatHub\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:40:51.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Message.cs",
+              "DocumentMoniker": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "ChatHub\\Models\\Message.cs",
+              "ToolTip": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Models\\Message.cs",
+              "RelativeToolTip": "ChatHub\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:28:43.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatRepository.cs",
+              "DocumentMoniker": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Repositories\\ChatRepository.cs",
+              "RelativeDocumentMoniker": "ChatHub\\Repositories\\ChatRepository.cs",
+              "ToolTip": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Repositories\\ChatRepository.cs",
+              "RelativeToolTip": "ChatHub\\Repositories\\ChatRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:22:48.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "ChatHub\\Services\\ChatService.cs",
+              "ToolTip": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Services\\ChatService.cs",
+              "RelativeToolTip": "ChatHub\\Services\\ChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:22:47.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "ChatHub\\Controllers\\ChatController.cs",
+              "ToolTip": "I:\\Fiverr\\Fiverr_Work_06\\ChatHub\\ChatHub\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "ChatHub\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:22:44.084Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

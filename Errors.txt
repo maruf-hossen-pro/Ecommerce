@@ -1,0 +1,36 @@
+First of all the file name "Hey-you-doing-ok" cahnge to Brandiaga - done
+Local User Signin by Google has error. - done
+Local user signin by facebook also has api error.
+Local user has no verification of gmail. - done
+only purchase people can review the product - done.
+Header Deliver Option.- perfectly ok. just click on detect my location it will detect yours. - done
+
+Digital content, shop by department, program and features and Help and setting option.(These options from front page not working. if working how should we settle down to link them to specified page.) - pending
+
+the three bread lines in Header with option (ALL) No option inside is workable so if making it workable what should we do so? - pending
+
+Cart page scrolling up has issue. - done
+
+Add to Wishlist option issue also no wishlist option in header.  done
+
+Admin Panle: (Color Yellow)
+
+Transaction History option.issue - this will updated when payment gateway will updated. because at this point no transaction have done yet. 
+
+Coupon and discount management. option issue
+Flash Sales optoin issue.
+Live Chat option issue. (Where will customer live chat with us)
+No currency changing and no option for that.
+When will email notification works?(like when we got any order or anything else). - after payment admin will have gate an email.
+
+No multi language support.
+Live chat bot not working.
+chat support not working.
+On checkout page COD option must be included with credit/debit card option.
+how will the admin panel mail and pass will be changed? - 
+
+Add product option Description box is not working.
+
+Shipping and Delivery Management add shipping only has FEDEX and UPS option and cant add more carriers?
+
+can't we add pictures in the categories we add like the test, electronics?
